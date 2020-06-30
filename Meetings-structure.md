@@ -15,9 +15,9 @@ In the following meetings, it’s good to get an update with any changes from th
 
 A potential agenda for the regular meetings:
 
-Update:  what’s new at work? What is going well? What is not?
-Review the current goal. Is the mentee doing anything actively at the moment to reach this goal?
-Answer any questions that the mentee has.
+- Update:  what’s new at work? What is going well? What is not?
+- Review the current goal. Is the mentee doing anything actively at the moment to reach this goal?
+- Answer any questions that the mentee has.
 
 In some cases, it might make sense to start with a higher frequency for meetings (once every 2 weeks), then reduce it to once per month or less, or ideally, agreeing that the goal was reached.
 
