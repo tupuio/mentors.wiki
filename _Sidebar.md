@@ -1,1 +1,1 @@
-tupu.io helps you grow in your career
+tupu.io 
