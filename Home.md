@@ -1,1 +1,1 @@
-Welcome to the mentors wiki!
+Welcome to the tupu.io mentors wiki!
